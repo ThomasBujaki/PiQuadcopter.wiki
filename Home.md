@@ -5,7 +5,7 @@ Current problems:
    - not ideal program to read gyro data - current
    - no flight controller - current
    - not ideal program to get image data - current
-fixed!   - only cw props - future
+   - only cw props - future --------- fixed! 
    - mount gyro - future
    - i2c connection is by breadboard - future
    - not ideal program to control micro servo controller - current
